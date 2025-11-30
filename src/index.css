@@ -1,0 +1,7 @@
+/* src/index.css */
+/* Solo importa la fuente. El proceso de Tailwind se manejará en tailwind-input.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
